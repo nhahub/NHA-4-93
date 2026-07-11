@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-library-panel: #14231d;
+  --color-library-paper: #fbfaf7;
+  --color-library-ink: #14231d;
+  --color-library-gold: #d4af37;
+  --color-library-gold-soft: #f4e8c1;
+  --color-library-success: #10b981;
+}
